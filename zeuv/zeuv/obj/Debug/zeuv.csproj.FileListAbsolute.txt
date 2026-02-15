@@ -1,0 +1,10 @@
+D:\Практика 5\zeuv\zeuv\bin\Debug\zeuv.exe.config
+D:\Практика 5\zeuv\zeuv\bin\Debug\zeuv.exe
+D:\Практика 5\zeuv\zeuv\bin\Debug\zeuv.pdb
+D:\Практика 5\zeuv\zeuv\obj\Debug\zeuv.csproj.AssemblyReference.cache
+D:\Практика 5\zeuv\zeuv\obj\Debug\zeuv.Form1.resources
+D:\Практика 5\zeuv\zeuv\obj\Debug\zeuv.Properties.Resources.resources
+D:\Практика 5\zeuv\zeuv\obj\Debug\zeuv.csproj.GenerateResource.cache
+D:\Практика 5\zeuv\zeuv\obj\Debug\zeuv.csproj.CoreCompileInputs.cache
+D:\Практика 5\zeuv\zeuv\obj\Debug\zeuv.exe
+D:\Практика 5\zeuv\zeuv\obj\Debug\zeuv.pdb
